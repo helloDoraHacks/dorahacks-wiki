@@ -77,6 +77,12 @@ nav_order: 1
         </a>
       </li>
       <li>
+      <li>
+        <a href="https://dorahacks.io/blog/guides/hackathon-sponsor-checklist/" target="_blank">
+          👩‍💻 Hackathon Sponsor Management Checklist
+        </a>
+      </li>
+      <li>
         <a href="https://dorahacks.io/blog/guides/diy-your-hackathon/" target="_blank">
           🧰 Manage Your DIY Hackathon
         </a>
