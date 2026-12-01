@@ -82,16 +82,15 @@ nav_order: 1
         </a>
       </li>
       <li>
-        <a href="https://dorahacks.io/blog/guides/diy-your-hackathon/" target="_blank">
-          🧰 Manage Your DIY Hackathon
-        </a>
-      </li>
-      <li>
         <a href="https://dorahacks.io/blog/guides/host-your-own-hackathons/" target="_blank">
           📋 Organizer Prep Checklist
         </a>
       </li>
-          <li>
+            <li>
+        <a href="https://dorahacks.io/blog/guides/diy-your-hackathon/" target="_blank">
+          🧰 Manage Your DIY Hackathon
+        </a>
+      </li>
       <a href="https://dorahacks.io/blog/guides/hackathon-judging-plan" target="_blank">
         📊 How to Design a Judging Plan
       </a>
