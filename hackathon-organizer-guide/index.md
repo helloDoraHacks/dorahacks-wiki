@@ -66,6 +66,24 @@ Need direct help? Contact us via Telegram [@dorahacksofficial](https://t.me/dora
 
 <div
   class="guide-card"
+  onclick="window.open('https://dorahacks.io/blog/guides/hackathon-sponsor-checklist/', '_blank')"
+>
+  <img
+    src="https://raw.githubusercontent.com/hellodorahacks/dorahacks-wiki/main/assets/Banner- Sponsor-Management.jpg"
+    alt="Hackathon Sponsor Management Checklist"
+  />
+  <div class="guide-card-content">
+    <h3>
+      Checklist: Things to Do to Work With Your Hackathon Sponsors
+    </h3>
+    <p>
+      Securing a sponsor is a huge win—but it’s only the beginning. Managing them effectively is how you ensure they come back for your next event.
+    </p>
+  </div>
+</div>
+
+<div
+  class="guide-card"
   onclick="window.open('https://dorahacks.io/blog/news/hackathon-operation/', '_blank')"
 >
   <img
